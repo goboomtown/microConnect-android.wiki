@@ -1,6 +1,6 @@
-Follow the below steps to obtain an API key.  The Boomtown API key is provided as a public/private key pair.  Do not share your private key with 3rd parties.
+The Boomtown API Key for use with microConnect is obtained from the Boomtown Relay website.  The API key is provided as a public/private (key/token) keypair.  Do not share your private key with 3rd parties.  To obtain a Boomtown API key:
 
-1. Log onto the Relay Website (https://relay.goboomtown.com)
+1. Log onto the Boomtown Relay website ([https://relay.goboomtown.com](https://relay.goboomtown.com)).
 1. Click "Orgs" in the left menu
 1. Find your organization in the list<br>![search for Org in Relay website](https://github.com/goboomtown/microConnect-android/raw/master/dist/images/Relay%20Orgs%20Profiles%20Search.png)
 1. Double-click your org. to show the "Edit Partner" panel
